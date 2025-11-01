@@ -1,2 +1,2 @@
 Hello world both!
-Second line
+Second lineMember 2 change
